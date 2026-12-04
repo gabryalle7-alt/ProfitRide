@@ -1,4 +1,4 @@
-name: Build ProfitRide APK
+name: Build ProfitRide APK v2
 
 on:
   push:
